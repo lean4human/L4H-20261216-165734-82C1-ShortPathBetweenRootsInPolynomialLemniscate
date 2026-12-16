@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-165734-82C1-ShortPathBetweenRootsInPolynomialLemniscate",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "185cbf5b1ff51452de0b3c3f7e8979b339b174c9f61d5a4caba7f2728e74e7d4",
+      "source": {
+        "revision": "f3549128e9adb29b25c35ab86f85a0a4e633e4b0",
+        "path": "README.md",
+        "sha256": "00f193ea584a8e36b5781bbcd0bab34e3eacc2dd89288126a54d37abab7a641e",
+        "authors": [
+          "Paul Erdős",
+          "Fritz Herzog",
+          "George Piranian"
+        ],
+        "locator": "Section 5, Problem 5, printed page 139. Section 1, printed page 125, gives the polynomial family and defines the strict sublevel set and unit disk.",
+        "prior_credit": "The original authors show that some component contains two root entries. The forum contributor ani later gave a degree-seven counterexample. Will Cook and the Plectis project formalized a specific member of the counterexample family and its path-length bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must there always exist two distinct indices $i,j$ and a continuous path $\\gamma:[0,1]\\to\\mathbb{C}$ from $z_i$ to $z_j$ that lies entirely in $E(f)$ and has Euclidean length strictly less than $2$? The length is the supremum of $\\sum_{k=1}^{m}|\\gamma(t_k)-\\gamma(t_{k-1})|$ over all finite partitions $0=t_0<\\cdots<t_m=1$. A repeated root can supply both endpoints of a constant path.",
+          "title": "Erdős–Herzog–Piranian’s question on short paths between polynomial roots",
+          "value": "The proposition states the original strict length bound with the roots counted by multiplicity. A single polynomial for which every eligible path has length at least two refutes the question."
+        },
+        "zh": {
+          "statement": "是否总有两个不同的下标 $i,j$，使得存在从 $z_i$ 到 $z_j$ 的连续路径 $\\gamma:[0,1]\\to\\mathbb{C}$，整条路径位于 $E(f)$ 中，且欧氏长度严格小于 $2$？路径长度是对所有有限分割 $0=t_0<\\cdots<t_m=1$ 取 $\\sum_{k=1}^{m}|\\gamma(t_k)-\\gamma(t_{k-1})|$ 的上确界。重根的两次出现可以作为同一条常值路径的两个端点。",
+          "title": "埃尔德什、赫尔佐格和皮拉尼安的多项式根间短路径问题",
+          "value": "该命题保留原题的严格路径长度界，并按重数计算根。只要给出一个多项式，使所有符合条件的路径长度都至少为二，就能否证原题。"
+        }
+      }
+    }
+  }
 }
